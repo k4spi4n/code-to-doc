@@ -9,6 +9,7 @@ module com.example.demo {
     requires org.apache.poi.ooxml.schemas; 
     requires org.apache.xmlbeans;
     requires org.apache.commons.io;
+    requires java.prefs;
 
     opens com.example to javafx.fxml;
     exports com.example;

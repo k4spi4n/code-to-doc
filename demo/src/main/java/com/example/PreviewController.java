@@ -50,6 +50,11 @@ public class PreviewController {
     void saveDocument(ActionEvent event) {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Save Output File");
+        
+        File initialDir = new File(ConfigManager.getDefaultOutputPath());
+        if (initialDir.exists() && initialDir.isDirectory()) {
+            fileChooser.setInitialDirectory(initialDir);
+        }
 
         if ("DOCX".equals(format)) {
             fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Word Document", "*.docx"));

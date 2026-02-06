@@ -17,6 +17,7 @@ public class CodeToDocApp extends Application {
         Scene scene = new Scene(root, 640, 480);
         stage.setTitle("Code to Docs Converter");
         stage.setScene(scene);
+        stage.setMaximized(true);
         stage.show();
     }
 
